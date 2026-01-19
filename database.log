@@ -1,0 +1,6 @@
+[2026-01-19 13:38:26] Logger inicializado
+[2026-01-19 13:38:27] Conexión establecida a localhost:3306/demo_db
+[2026-01-19 13:38:27] Query ejecutado: SELECT * FROM usuarios
+[2026-01-19 13:38:27] Query ejecutado: INSERT INTO logs VALUES ('demo')
+[2026-01-19 13:38:27] Conexión cerrada a localhost:3306/demo_db
+[2026-01-19 13:38:27] Logger siendo destruido

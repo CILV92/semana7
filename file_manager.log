@@ -1,0 +1,23 @@
+[2026-01-19 13:38:26] Logger inicializado
+[2026-01-19 13:38:26] FileManager #1: Archivo temporal.txt abierto exitosamente
+[2026-01-19 13:38:26] FileManager #1: Escritos 36 caracteres
+[2026-01-19 13:38:26] FileManager #1: Escritos 47 caracteres
+[2026-01-19 13:38:26] Logger inicializado
+[2026-01-19 13:38:26] FileManager #2: Archivo temporal.txt abierto exitosamente
+[2026-01-19 13:38:26] FileManager #2: Contenido leído (83 caracteres)
+[2026-01-19 13:38:27] Logger inicializado
+[2026-01-19 13:38:27] FileManager #3: Archivo test1.txt abierto exitosamente
+[2026-01-19 13:38:27] Logger inicializado
+[2026-01-19 13:38:27] FileManager #4: Archivo test2.txt abierto exitosamente
+[2026-01-19 13:38:27] Logger inicializado
+[2026-01-19 13:38:27] FileManager #5: Archivo test3.txt abierto exitosamente
+[2026-01-19 13:38:27] FileManager #3: Archivo cerrado
+[2026-01-19 13:38:27] Logger siendo destruido
+[2026-01-19 13:38:27] FileManager #4: Archivo cerrado
+[2026-01-19 13:38:27] Logger siendo destruido
+[2026-01-19 13:38:27] FileManager #5: Archivo cerrado
+[2026-01-19 13:38:27] Logger siendo destruido
+[2026-01-19 13:38:27] FileManager #1: Archivo cerrado
+[2026-01-19 13:38:27] Logger siendo destruido
+[2026-01-19 13:38:27] FileManager #2: Archivo cerrado
+[2026-01-19 13:38:27] Logger siendo destruido
